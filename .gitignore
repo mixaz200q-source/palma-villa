@@ -1,0 +1,7 @@
+_deprecated/
+assets/
+docs/
+tools/
+deploy/
+TASKS.md
+.DS_Store

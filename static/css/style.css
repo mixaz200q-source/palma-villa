@@ -283,7 +283,8 @@ p { margin: 0; }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to top, rgba(5,5,5,.92) 0%, rgba(5,5,5,.35) 42%, rgba(5,5,5,.5) 100%);
+    linear-gradient(to right, rgba(5,5,5,.85) 0%, rgba(5,5,5,.55) 45%, rgba(5,5,5,.25) 100%),
+    linear-gradient(to top, rgba(5,5,5,.92) 0%, rgba(5,5,5,.55) 50%, rgba(5,5,5,.6) 100%);
 }
 
 .hero__inner {
@@ -318,7 +319,9 @@ p { margin: 0; }
   to { opacity: 1; transform: none; }
 }
 
-.hero__line--dim { color: var(--silver); }
+.hero__line--dim { color: rgba(245,245,243,.78); }
+.hero__line { text-shadow: 0 2px 24px rgba(0,0,0,.55); }
+.hero__meta { text-shadow: 0 1px 12px rgba(0,0,0,.6); }
 
 .hero__meta {
   display: flex;
@@ -1238,3 +1241,6 @@ p { margin: 0; }
 .story__text { margin-top: 2rem; display: grid; gap: 1.3rem; }
 .story__text p { color: var(--silver); line-height: 1.75; font-size: clamp(1rem, 1.4vw, 1.12rem); }
 .story__note { color: var(--white-dim, #888) !important; font-style: italic; font-size: .92rem !important; }
+
+/* guarantee only the active plan/render image shows */
+.plans__stage img[hidden] { display: none !important; }

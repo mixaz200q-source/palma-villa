@@ -552,7 +552,7 @@
     function setBusy(on) {
       busy = on;
       submit.disabled = on;
-      label.innerHTML = on ? '<span class="spinner"></span>' : 'Получить презентацию';
+      label.innerHTML = on ? '<span class="spinner"></span>' : 'Записаться на показ';
     }
 
     form.addEventListener('submit', function (e) {
@@ -580,7 +580,7 @@
         .then(function (result) {
           if (result.data && result.data.ok) {
             form.reset();
-            setStatus('Заявка отправлена. Свяжемся с вами лично.', 'ok');
+            setStatus('Спасибо. Мы свяжемся с вами для согласования индивидуального показа.', 'ok');
             track('presentation_request');   // только по факту успеха
           } else {
             setStatus((result.data && result.data.error) || 'Не удалось отправить заявку', 'err');

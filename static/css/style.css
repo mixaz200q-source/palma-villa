@@ -1244,3 +1244,14 @@ p { margin: 0; }
 
 /* guarantee only the active plan/render image shows */
 .plans__stage img[hidden] { display: none !important; }
+
+/* video section characteristic chips */
+.video__chips { display: flex; flex-wrap: wrap; gap: 1.4rem 2rem; margin-top: 1.6rem; }
+.video__chips span {
+  font-size: var(--fs-label); letter-spacing: .22em; text-transform: uppercase;
+  color: var(--silver); position: relative; padding-left: 1.1rem;
+}
+.video__chips span::before {
+  content: ''; position: absolute; left: 0; top: 50%; width: .5rem; height: 1px;
+  background: var(--silver);
+}

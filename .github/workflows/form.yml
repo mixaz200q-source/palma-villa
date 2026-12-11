@@ -1,0 +1,10 @@
+name: Static form contract
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  form:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - run: node --test tests/form-contract.cjs

@@ -578,7 +578,7 @@
             .then(function (data) { return { status: res.status, data: data }; });
         })
         .then(function (result) {
-          if (result.data && result.data.ok) {
+          if (result.status >= 200 && result.status < 300 && result.data && result.data.ok === true) {
             form.reset();
             setStatus('Спасибо. Мы свяжемся с вами для согласования индивидуального показа.', 'ok');
             track('presentation_request');   // только по факту успеха
